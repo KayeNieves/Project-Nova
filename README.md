@@ -1,8 +1,8 @@
 # Repository-5
-## Activity 5
-## JavaScript Authentication, Configuration, and Git Troubleshooting
 
-## Overview
+## Activity 5
+
+## JavaScript Authentication, Configuration, and Git Troubleshooting
 
 This repository documents my programming and version control activities, focusing on three main components: `authService.js`, `config.js`, and Git troubleshooting.
 
